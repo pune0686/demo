@@ -1,0 +1,255 @@
+======================= 
+=== [MRP Debug Log ]=== 
+======================= 
+ 
+Checking for OEM folder and structure... 
+OEM's folder structure appears to be correct. 
+ 
+Checking for CustomTheme... 
+CustomTheme option was not defined. 
+ 
+Check Lock/Login screen variable state... 
+Lock/Login screen variable = Can be used for Kernel: 10.0 
+Lock/Login screen's will be replaced as defined by user's option. 
+ 
+==================================================== 
+===[ First selection of 'User' Options: Started ]=== 
+==================================================== 
+[007] Automatic or User set System Drive Partition Name. 
+[008] Internal Flag Variables Set. 
+[032] Start of Win10 Only options section - Mail/Store Un-Pin on Taskbar etc. 
+[041] Set Control Panel's view to Category {Default}. 
+===================================================== 
+===[ First selection of 'User' Options: Finished ]=== 
+===================================================== 
+ 
+Transfer of options to any new User accounts later: Disabled. 
+ 
+Prechecks Done - Start Main Processing Section... 
+ 
+OS Installation Date/Time : 09/08/2025 {UTC} -- 10:54am 
+MRP Version Installed     : CY20M10D12-R130.0.BL 
+MRP Config File Used      : N/A 
+ 
+Unicode Mode              : Operative 
+Original Codepage         : 437 
+  
+=================== 
+===[ Variables ]=== 
+=================== 
+Oobe State     : System Controlled 
+Install Type   : Client {Non Server} 
+HyperVisor     : No 
+PC System Type : Mobile {0x2} 
+Chassis Type   : 09 {Laptop} 
+Domain Detected: No 
+OS Full Name   : Microsoft Windows 10 Pro 
+OS Name {Reg}  : Windows 10 Pro 
+OS SKU Version : Windows 10 Pro {48} 
+OS Architecture: x64 {AR:1} 
+Edition {REG}  : Professional 
+Edition {WMIC} : Professional 
+Edition {Comp} : Enterprise 
+Edition {OSED} : Professional 
+Edition {OM1}  : Professional 
+Edition {Type} : General 
+Release ID     : 2009 
+Build ID {R}   : 19043 
+Build ID {V}   : 19043 
+Build Branch{R}: vb_release 
+Reference Ver  : 10.0.19041.1 
+ProductID Ref  : 3308 
+Base Build Rev : 1 {0x1h} 
+UBR            : 1052 
+RS3 Plus       : Yes 
+RS4 Plus       : Yes 
+RS5 Plus       : Yes 
+Language/Code  : en-US / 1033 {0x409h} 
+Locale         : English – United States 
+GeoID ISO Loc  : United States [244] 
+GeoID CUR Loc  : United States [244] 
+Time Zone Data : Pacific Standard Time 
+ 
+========================= 
+===[ Main Processing ]=== 
+========================= 
+Obtaining Motherboard information. 
+Checking for SLIC and MSDM tables. 
+ 
+================================ 
+===[ DMI/SMBIOS Information ]=== 
+================================ 
+CSNAME             : [Latitude E5440] 
+SYSMODEL           : [Latitude E5440] 
+CSVENDOR           : [Dell Inc.] 
+SYSMNF             : [Dell Inc.] 
+BASEMNF            : [Dell Inc.] 
+BASEPRO            : [0XWPD7] 
+ 
+BIOS or SLIC ID 1  : DELL   - 1072009 
+SLIC Information   : v2.1 - SLIC table with marker present 
+MSDM Information   : No MSDM Table Present 
+ 
+ 
+Checking CPU and Memory information... 
+Checking number of CPU's fitted. 
+Checking CPU Max Clock Speed. 
+Checking CPU Cores. 
+Checking CPU Manufacturer. 
+Checking CPU Threads. 
+Checking CPU Name. 
+Checking CPU Description. 
+Checking CPU Datawidth, {Bits}. 
+Checking CPU ID. 
+Checking if CPU Virtualization mode is active or not. 
+  
+Checking Memory configuration. 
+SMBIOS Memory Type: DDR3 {24}. 
+Checking Memory Error Correction type. 
+Checking Memory Devices/Slots. 
+Checking Memory Max Capacity. 
+Total Memory - 15.91 GiB 
+Used Memory  - 658.45 MiB 
+Free Memory  - 15.26 GiB [95.96%] 
+  
+Checking Meltdown/Spectre awareness. 
+  
+Show User Options display section. 
+Drive Label Section. 
+ 
+Checking for 'Retail.txt'. 
+The 'Retail.txt' file was not detected within the 'Scripts' folder. 
+  
+Checking for 'ei.cfg'. 
+The 'ei.cfg' file was detected within the 'F:\sources' folder. [DV] 
+ 
+Checking for 'Pid.txt'. 
+The 'PID.txt' file was not detected. 
+ 
+Querying DMI for any OEM brand information. 
+ 
+======================== 
+===[ DMI Processing ]=== 
+======================== 
+CSVENDOR           : DMI + Database = Possible Match [Dell]. 
+ 
+No DMI conflicts was found. 
+DMI query routine has completed. 
+ 
+  
+Checking for any SLIC data. 
+ 
+Bypassed Virtual Machine data checks as DMI [Dell] was detected.  
+ 
+Dell [#04] Manufacturer was detected for automated theme/branding. 
+BIOS defined 'Latitude E5440' model name has been applied. 
+Theme Processing Routines. 
+User's specified theme was not defined. 
+DMI theme 'Dell' will be applied. 
+Transfer Section. 
+Windows 10: Primary User Account Picture Management 
+Windows 10: Additional User Account Picture's Management. 
+Processing the Lock\Log-On Screen Routine. 
+Replaced 'img100' file. 
+The Log-On Background 'img105' was replaced. Original renamed as img0105. 
+See the MRP log file{s}, found on the C: drive, for more details of above sections. 
+Processing Brand/Theme Files Transfer Routines. 
+The '$OEM$.theme' file transferred OK. {Ref: TF} 
+The Theme's branding files have been transferred. 
+The original 'Aero.theme' has been backed up and replaced.  
+Registry sections for 'InstallTheme' and 'CurrentTheme' set to '$OEM$.theme'. 
+Dell OEM brand theme has been applied. 
+Checking for SetupComplete/FirstLogon files within the 'Scripts' folder... 
+The 'SetupComplete.cmd' file was detected. 
+Malfunction of the Project/Theme may happen if deletion of the 'Scripts' folder, or use of a forced Shutdown/Reboot command, is done within this file. 
+ 
+Option Utilization Started... 
+ 
+Set selected MRP Options into default hive. 
+Unpin Mail,Store, Taskview, PeopleBand and 'No Edit With Photos' Options, {if selected}. 
+Shortcut Arrow Design Option. 
+No Delete Confirm, No Shortcut Prefix, Show Extensions and Classic Menus Options. 
+Set selected Options into default hives. 
+Block 'CompatTelRunner.exe' via the Windows Firewall and disable any of its related tasks. {Ref:1} 
+ 
+Option Utilization Completed. 
+ 
+Primary/Branding script has completed, SetupComplete.cmd script will now be run via Windows Setup. 
+-------------------------------------------------------------------------------- 
+ 
+================================================================================ 
+========================[ Add-On Manager - Log Section ]======================== 
+================================================================================ 
+ 
+Edition Chk    : [Professional] {Ed0} 
+Edition Chk1   : [Professional] {Ed1} 
+Edition Chk2   : [Professional] {W2S} 
+Edition {Type} : [General] 
+Pre Windows 10 : [No] 
+Theme Reg Tweak: Applied 
+Transfer Opts  : [No] 
+ 
+========================================== 
+===[ Built-In 'Administrator' Details ]=== 
+========================================== 
+Localized Name : Administrator 
+Account Active : No {Disabled} 
+Account Status : Degraded 
+  
+MSDM Routine   : Not processed. 
+ 
+DefUsr0 Removal: [Method 1N - Successful]  
+ 
+TB/HL Routine  : [Default Colors] 
+TitleBar Color : [Blue] 
+Highlight Color: [Default] 
+AccentColor    : [Default] 
+ColorizationCol: [Default] 
+AccPalletColor : [Default] 
+ 
+====================================================== 
+===[ Bios Mode and OS Drive Partition Information ]=== 
+====================================================== 
+A-Routine BMode: [Unknown] 
+A-Routine DPart: [GPT] 
+WMIC BMode     : [GPT System] 
+WMIC DPart     : [GPT] 
+SecureBoot     : [{Q} Disabled] 
+ 
+==================== 
+===[ Other Data [=== 
+==================== 
+AO1 Flags S1   : [DUT=0], [DWT=0], [DAT=0], [DPA=0], [DOU=0], [DSC=0], [DFL=0] 
+AO2 Flags S2   : [PRI=0], [A2B=0], [B2Z=0], [MKU=0], [OSP=0], [OPT=0] [OKF=0] 
+AO2 Flags S3   : [SEC=0] 
+DT Prot Status : [Disabled] 
+ 
+First Tidy Up  : Started 
+First Tidy Up  : Used Files 
+First Tidy Up  : Used Environment Variables 
+First Tidy Up  : Completed 
+ 
+Detecting Activation Status... 
+Detecting Activation Status - Done. 
+Detecting License Channel Type... 
+Processed License Channel Type. Retail {PKC} 
+ 
+======================== 
+===[ License Status ]=== 
+======================== 
+License Status  : Notification 
+Channel Status  : Retail {PKC} 
+VL/KMS Capable  : Yes 
+Reason Code     : 0xC004F034 {Dec: 3221549108} 
+Reason Text     : License not found/invalid or could not connect to the Activation Server.  
+ 
+Final Tidy Up  : Started 
+Final Tidy Up  : Redundant Environment Variables 
+Final Tidy Up  : Redundant Environment Variables 
+Final Tidy Up  : Completed 
+ 
+Unicode Mode   : Deactivated 
+Orig Codepage  : 437 
+ 
+---------------------------------------------------------------------- 
+MRP's enhanced debug log has completed. 
